@@ -99,7 +99,7 @@ docker build -t mysql_master -f ./Dockerfile_master .
 docker build -t mysql_slave -f ./Dockerfile_slave .
 <img width="725" height="313" alt="image" src="https://github.com/user-attachments/assets/521e2e3b-7222-461e-a093-d779e9ed511d" />
 
-Шаг 9. Запускаем контейнеры
+9. Запускаем контейнеры
 
 sudo docker run --name mysql_master --net replication -p 3307:3306 -d mysql_master
 <img width="912" height="29" alt="image" src="https://github.com/user-attachments/assets/b504b24d-b71e-4deb-a994-1a0d38c23db8" />
@@ -108,7 +108,7 @@ sudo docker run --name mysql_master --net replication -p 3307:3306 -d mysql_mast
 sudo docker run --name mysql_slave --net replication -p 3308:3306 -d mysql_slave
 <img width="898" height="38" alt="image" src="https://github.com/user-attachments/assets/01b93f06-f340-40f8-a9ef-0bd08eecd0ed" />
 
-Шаг 10. Проверяем статус и как работает реплика
+10. Проверяем статус и как работает репликаа
 
  <img width="1113" height="73" alt="image" src="https://github.com/user-attachments/assets/8e6c32f6-9776-49a3-97d7-eaab93efcffb" />
 
